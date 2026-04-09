@@ -27,7 +27,7 @@ O sistema utiliza estruturas de repetição (`for`) e decisão (`if/elif`) para 
 
 ### 📋 Como executar
 1. Certifique-se de ter o Python instalado em sua máquina.
-2. Baixe o arquivo `app.py`
+2. Baixe o arquivo `gustavoRamosMascarenhas_Ag8_DS_I.py`
 3. No terminal, execute o comando:
    ```bash
-   python app.py
+   python gustavoRamosMascarenhas_Ag8_DS_I.py
